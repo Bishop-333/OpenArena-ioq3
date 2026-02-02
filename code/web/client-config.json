@@ -11,17 +11,18 @@
             {"src": "baseoa/pak6-patch085.pk3", "dst": "/baseoa"},
             {"src": "baseoa/pak6-patch088.pk3", "dst": "/baseoa"},
             {"src": "baseoa/z_oacmp-volume1-v3.pk3", "dst": "/baseoa"},
+            {"src": "baseoa/z_omgmp-v4.5.1.pk3", "dst": "/baseoa"},
             {"src": "baseoa/vm/cgame.qvm", "dst": "/baseoa/vm"},
             {"src": "baseoa/vm/qagame.qvm", "dst": "/baseoa/vm"},
             {"src": "baseoa/vm/ui.qvm", "dst": "/baseoa/vm"}
         ]
     },
-    "missionpack": {
+    "omega": {
         "files": [
-            {"src": "missionpack/mp-pak0.pk3", "dst": "/missionpack"},
-            {"src": "missionpack/vm/cgame.qvm", "dst": "/missionpack/vm"},
-            {"src": "missionpack/vm/qagame.qvm", "dst": "/missionpack/vm"},
-            {"src": "missionpack/vm/ui.qvm", "dst": "/missionpack/vm"}
+            {"src": "omega/z_omega-v3.3.8.pk3", "dst": "/omega"},
+            {"src": "omega/vm/cgame.qvm", "dst": "/omega/vm"},
+            {"src": "omega/vm/qagame.qvm", "dst": "/omega/vm"},
+            {"src": "omega/vm/ui.qvm", "dst": "/omega/vm"}
         ]
     }
 }
