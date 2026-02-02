@@ -26,7 +26,7 @@ if (window.location.protocol === 'file:') throw new Error(`Unfortunately browser
 const urlParams = new URLSearchParams(window.location.search);
 const com_basegame = urlParams.get('com_basegame') || BASEGAME;
 const fs_basegame = urlParams.get('fs_basegame') || '';
-const fs_game = urlParams.get('fs_game') || '';
+const fs_game = urlParams.get('fs_game') || 'omega';
 let generatedArguments = `
     +set sv_pure 0
     +set net_enabled 0
